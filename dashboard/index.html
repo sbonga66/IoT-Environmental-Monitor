@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoT Environmental Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>IoT Environmental Monitor</h1>
+        <p>ESP32 Environmental Monitoring System</p>
+    </header>
+
+    <main>
+
+        <section class="status">
+            <h2>System Status</h2>
+            <p>🟢 ESP32-001 - Online</p>
+            <p>Location: IoT Lab</p>
+        </section>
+
+
+        <section class="sensors">
+
+            <div class="card">
+                <h3>🌡️ Temperature</h3>
+                <p id="temperature">24</p>
+                <span>°C</span>
+            </div>
+
+            <div class="card">
+                <h3>💧 Humidity</h3>
+                <p id="humidity">40</p>
+                <span>%</span>
+            </div>
+
+            <div class="card">
+                <h3>🌫️ Air Quality</h3>
+                <p id="airQuality">20</p>
+                <span>AQI</span>
+            </div>
+
+            <div class="card">
+                <h3>💡 Light Level</h3>
+                <p id="lightLevel">24</p>
+                <span>%</span>
+            </div>
+
+        </section>
+
+
+        <section class="chart-section">
+
+            <h2>Environmental Readings</h2>
+
+            <canvas id="chart"></canvas>
+
+        </section>
+
+
+        <section class="alerts">
+
+            <h2>Alerts</h2>
+
+            <p id="alert">
+                🟢 All sensors are working normally.
+            </p>
+
+        </section>
+
+
+        <section class="history">
+
+            <h2>Reading History</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Temperature</th>
+                        <th>Humidity</th>
+                        <th>Air Quality</th>
+                        <th>Light</th>
+                    </tr>
+                </thead>
+
+                <tbody id="history"></tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>IoT Environmental Monitoring Project</p>
+        <p>ESP32 • Wokwi • JavaScript</p>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
